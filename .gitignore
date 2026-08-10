@@ -2,3 +2,5 @@
 .env
 ffmpeg.exe
 ffmpeg.zip
+__pycache__/
+tmp/

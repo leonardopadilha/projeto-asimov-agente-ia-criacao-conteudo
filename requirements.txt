@@ -1,0 +1,8 @@
+agno
+openai
+tavily-python
+groq==1.6.0
+python-dotenv==1.2.2
+sqlalchemy
+fastapi
+uvicorn[standard]
