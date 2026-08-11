@@ -9,6 +9,8 @@ from agno.tools.tavily import TavilyTools # TavilyTools permite pesquisa na inte
 from agno.db.sqlite import SqliteDb
 from agno.os import AgentOS
 
+from tools import ler_transcricoes
+
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -23,7 +25,7 @@ copywriter = Agent(
         db_file="tmp/storage.db"
     ),
 
-    tools=[TavilyTools()],
+    tools=[TavilyTools(), ler_transcricoes],
 
     # web_search_using_tavily
     debug_mode=True,
